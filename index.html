@@ -102,6 +102,8 @@
 </head>
 <body>
 
+<style>@keyframes sqpulse{0%,100%{opacity:1}50%{opacity:.72}}</style>
+<div style="background:#B3261E;color:#fff;text-align:center;padding:10px 16px;font-weight:700;font-size:.95rem;animation:sqpulse 1.6s ease-in-out infinite;">&#9888;&#65039; Do not multiply your new assessment by last year's tax rate. The 2027 rate has not been set and will be much lower. <a href="#estimator" style="color:#fff;text-decoration:underline;">Why &darr;</a></div>
 <div class="alert">📬 New assessment notices have been mailed. <a href="#notice" style="color:var(--navy);">Here's what happens next &darr;</a></div>
 
 
@@ -118,7 +120,6 @@
     <a href="#dates">What's Next</a>
     <a href="#appeal">Review &amp; Appeal</a>
     <a href="#mayorbill">The Mayor's Bill</a>
-    <a href="#estimator">Tax Estimator</a>
     <a href="#dollar">Your Tax Dollar</a>
     <a href="#faq">FAQ</a>
     <a href="#inspections">Inspections</a>
@@ -232,56 +233,11 @@
 </section>
 
 <section id="estimator">
-  <div class="calc">
-    <h2>Your current taxes, explained</h2>
-    <div class="sub">Enter the assessed value from your tax bill or assessment notice.</div>
-    <label for="av">Current assessed value</label>
-    <div class="inputrow">
-      <span class="pre">$</span>
-      <input type="text" id="av" inputmode="numeric" placeholder="e.g. 678,300" autocomplete="off">
-    </div>
-    <button class="exbtn" id="exbtn" type="button">Try a sample Manasquan home: $678,300</button>
-
-    <div class="results" id="results" style="display:none;">
-      <div class="res">
-        <div class="lbl">ESTIMATED ANNUAL TAX</div>
-        <div class="val" id="bill">—</div>
-        <div class="sub2">at the 2025 all-in rate of $1.803 per $100 of assessed value</div>
-      </div>
-      <div class="res">
-        <div class="lbl">IMPLIED MARKET VALUE</div>
-        <div class="val" id="mkt">—</div>
-        <div class="sub2">your assessment ÷ the State's official 50.30% ratio for Manasquan</div>
-      </div>
-    </div>
-    <div class="quarter" id="quarter"></div>
-
-    <div class="dist" id="dist">
-      <div class="lbl">WHERE YOUR TAX DOLLAR GOES</div>
-      <div class="pie" style="--pie-hole:var(--navy);width:160px;height:160px;">
-        <div class="center" style="color:#fff;"><span id="pieTotal" style="font-size:1.05rem;font-weight:800;"></span><span style="font-size:.62rem;font-weight:700;color:#CFC9E6;">per year</span></div>
-      </div>
-      <div class="legend" style="justify-content:center;margin-top:12px;">
-        <span><i style="background:#E5A527;"></i>Schools 51.9% — <b id="dSchool"></b></span>
-        <span><i style="background:#8A80C8;"></i>Municipal 23.1% — <b id="dMuni"></b></span>
-        <span><i style="background:#CFC9E6;"></i>County 22.4% — <b id="dCounty"></b></span>
-        <span><i style="background:#3E8E7E;"></i>Fire &amp; other 2.7% — <b id="dOther"></b></span>
-      </div>
-    </div>
-
-    <div class="finePrint">Estimates for education only — your actual bill is set by the Tax Collector and may reflect deductions or exemptions. Implied market value is a borough-wide statistical average (NJ Division of Taxation 2026 Certification of Average Ratios), not an appraisal of your property. Rate of $1.803 reflects the combined 2025 levies (county, school, municipal, open space, health, and fire district) as shown on Manasquan tax bills.</div>
-  </div>
-
-  <div class="explain" style="margin-top:16px;">
-    <h2>Why is my assessment only about half my home's value?</h2>
-    <p><b>What the ratio is:</b> every year, the NJ Division of Taxation compares the actual sale prices of Manasquan properties that sold against their assessed values. The average of those comparisons becomes the official "average ratio" (the Director's Ratio), certified each October for every town in the State. For 2026, Manasquan's ratio is <b>50.30%</b> — meaning the typical Manasquan property is assessed at about half of what it would actually sell for, because assessments were last set to market more than a decade ago and prices have risen a lot since.</p>
-    <div style="background:#fff;border:2px solid var(--goldd);border-radius:12px;padding:14px 16px;margin:12px 0;">
-      <div style="font-size:.72rem;font-weight:700;letter-spacing:1.5px;color:var(--goldd);margin-bottom:6px;">HOW TO ESTIMATE WHAT THE TOWN'S MATH SAYS YOUR HOME IS WORTH</div>
-      <div style="font-weight:800;color:var(--navy);font-size:1.02rem;">Your assessed value &nbsp;÷&nbsp; 0.5030 &nbsp;=&nbsp; implied market value</div>
-      <div style="font-size:.88rem;color:var(--ink);margin-top:6px;">Example — the Mayor's home: <b>$678,300 ÷ 0.5030 ≈ $1.35 million</b>. That's only a statistical average. Your new assessment is based on your actual property.</div>
-    </div>
-    <p>But 50.30% is only an <b>average</b>. Some properties sit well above it, some well below — which means the tax burden has quietly drifted out of balance between neighbors. The reassessment resets every property to 100% of today's value so everyone's share is measured by the same yardstick.</p>
-    <p><b>And no, a higher assessment does not mean a higher bill by the same amount.</b> When the town's total value rises, the tax rate falls correspondingly. The reassessment does not raise one extra dollar for the Borough, the schools, or the County. Whether your individual bill rises, falls, or stays flat depends only on how your value changed <i>relative to everyone else's</i>.</p>
+  <div style="background:#B3261E;color:#fff;border-radius:14px;padding:18px 20px;text-align:center;">
+    <div style="font-size:1.6rem;">&#9888;&#65039;</div>
+    <div style="font-size:1.15rem;font-weight:800;margin:4px 0 6px;">Do not use the 2025 or 2026 tax rate with your new assessment</div>
+    <p style="font-size:.95rem;margin:0 0 8px;">Multiplying your <b>new 2027 assessment</b> by last year's tax rate will give you a number that is <b>far too high</b>. Because every assessment in town is going up, the 2027 tax rate will be <b>much lower</b>.</p>
+    <p style="font-size:.95rem;margin:0;">The 2027 rate is not set yet. It will be set once the County, the school district, the fire district and the Borough finalize their 2027 budgets. We have taken the tax estimator offline until then.</p>
   </div>
 </section>
 
@@ -474,42 +430,7 @@
   <div style="margin-top:16px;"><span style="font-size:.82rem;color:#ABA3CC;">Police Department (non-emergency)</span><br><a href="tel:7322231000" style="color:#E5A527;font-weight:700;text-decoration:none;">(732) 223-1000</a></div>
 </footer>
 
-<script>
-(function(){
-  var RATE = 1.803;    // 2025 all-in rate per $100 (matches actual Manasquan bills incl. fire district)
-  var RATIO = 0.5030;  // NJ 2026 average ratio for Manasquan
-  var SPLIT = {school:0.5186, muni:0.2313, county:0.2235, other:0.0266};
-  var av = document.getElementById('av');
 
-  function fmt(n){ return n.toLocaleString('en-US', {style:'currency', currency:'USD', maximumFractionDigits:0}); }
-
-  function recalc(){
-    var raw = av.value.replace(/[^0-9]/g,'');
-    av.value = raw.length ? parseInt(raw,10).toLocaleString('en-US') : '';
-    var v = parseInt(raw||'0',10);
-    var show = v >= 10000;
-    document.getElementById('results').style.display = show ? 'grid' : 'none';
-    document.getElementById('quarter').style.display = show ? 'block' : 'none';
-    document.getElementById('dist').style.display = show ? 'block' : 'none';
-    if(!show) return;
-    var bill = v/100*RATE;
-    document.getElementById('bill').textContent = fmt(bill);
-    document.getElementById('mkt').textContent = fmt(v/RATIO);
-    document.getElementById('quarter').innerHTML = 'That\'s roughly <b>' + fmt(bill/4) + ' per quarter</b> (' + fmt(bill/12) + '/month).';
-    document.getElementById('dSchool').textContent = fmt(bill*SPLIT.school);
-    document.getElementById('dMuni').textContent = fmt(bill*SPLIT.muni);
-    document.getElementById('dCounty').textContent = fmt(bill*SPLIT.county);
-    document.getElementById('dOther').textContent = fmt(bill*SPLIT.other);
-    document.getElementById('pieTotal').textContent = fmt(bill);
-  }
-  av.addEventListener('input', recalc);
-  document.getElementById('exbtn').addEventListener('click', function(){
-    av.value = '678,300'; recalc();
-    av.scrollIntoView({behavior:'smooth', block:'center'});
-  });
-
-})();
-</script>
 
 </body>
 </html>
